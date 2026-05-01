@@ -1,6 +1,6 @@
 # FinanceVue Dashboard
 
-A financial analytics dashboard built with **React** and **TypeScript**, designed to visualize key financial statements — income statement, balance sheet, and cash flow — through interactive charts and summary cards. Pairs with the [FinanceVue API](https://github.com/janinevallente/financevue-api) for Excel file parsing and financial metric computation. Originally developed as part of a commissioned academic project in 2024; this public version has been modified to remove sensitive data and backend integrations.
+A corporate financial monitoring dashboard built with **React** and **TypeScript**, designed to visualize key financial statements — income statement, balance sheet, and cash flow — through interactive charts and summary cards. Pairs with the [FinanceVue API](https://github.com/janinevallente/financevue-api) for Excel file parsing and financial metric computation. Originally developed as part of a commissioned academic project in 2024; this public version has been modified to remove sensitive data and backend integrations.
 
 ---
 
